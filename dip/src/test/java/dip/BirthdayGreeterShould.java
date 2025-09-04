@@ -11,7 +11,7 @@ import java.io.PrintStream;
 import java.time.MonthDay;
 import java.util.Collections;
 
-import static com.codurance.dip.EmployeeBuilder.anEmployee;
+import static dip.EmployeeBuilder.anEmployee;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.mockito.BDDMockito.given;
 
