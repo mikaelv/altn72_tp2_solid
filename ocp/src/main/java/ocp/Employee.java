@@ -1,4 +1,4 @@
-package com.codurance.ocp;
+package ocp;
 
 public class Employee {
 

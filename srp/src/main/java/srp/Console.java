@@ -1,4 +1,4 @@
-package com.codurance.srp;
+package srp;
 
 public class Console {
     public void printLine(String line) {

@@ -1,4 +1,4 @@
-package com.codurance.srp;
+package srp;
 
 import java.util.List;
 

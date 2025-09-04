@@ -1,4 +1,4 @@
-package com.codurance.srp;
+package srp;
 
 import java.text.DecimalFormat;
 import java.text.DecimalFormatSymbols;

@@ -1,4 +1,4 @@
-package com.codurance.ocp;
+package ocp;
 
 public enum EmployeeType {
     MANAGER, ENGINEER

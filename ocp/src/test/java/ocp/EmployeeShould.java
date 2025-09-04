@@ -1,4 +1,4 @@
-package com.codurance.ocp;
+package ocp;
 
 import org.junit.jupiter.api.Test;
 
