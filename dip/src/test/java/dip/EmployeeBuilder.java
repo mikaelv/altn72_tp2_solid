@@ -1,4 +1,4 @@
-package com.codurance.dip;
+package dip;
 
 import java.time.LocalDate;
 

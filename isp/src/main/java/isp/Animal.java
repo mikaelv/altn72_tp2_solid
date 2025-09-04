@@ -1,4 +1,4 @@
-package com.codurance.isp;
+package isp;
 
 public interface Animal {
     void fly();

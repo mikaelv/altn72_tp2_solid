@@ -1,4 +1,4 @@
-package com.codurance.dip;
+package dip;
 
 public class Email {
     private final String to;

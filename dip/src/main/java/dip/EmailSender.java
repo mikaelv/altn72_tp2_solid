@@ -1,4 +1,4 @@
-package com.codurance.dip;
+package dip;
 
 public class EmailSender {
     public void send(Email email) {

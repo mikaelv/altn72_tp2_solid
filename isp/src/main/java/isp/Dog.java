@@ -1,4 +1,4 @@
-package com.codurance.isp;
+package isp;
 
 public class Dog implements Animal {
     @Override

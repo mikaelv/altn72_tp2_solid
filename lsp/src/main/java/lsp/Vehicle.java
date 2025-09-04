@@ -1,4 +1,4 @@
-package com.codurance.lsp;
+package lsp;
 
 public abstract class Vehicle {
 

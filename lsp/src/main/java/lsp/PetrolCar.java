@@ -1,4 +1,4 @@
-package com.codurance.lsp;
+package lsp;
 
 public class PetrolCar extends Vehicle {
   private static final int FUEL_TANK_FULL = 100;

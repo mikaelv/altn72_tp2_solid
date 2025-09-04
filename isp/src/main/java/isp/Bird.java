@@ -1,4 +1,4 @@
-package com.codurance.isp;
+package isp;
 
 public class Bird implements Animal {
     public void bark() { }
